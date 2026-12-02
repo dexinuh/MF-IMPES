@@ -60,7 +60,7 @@ Other case names are listed in [config/experiments.csv](config/experiments.csv).
 | MF-IMPES pressure step | 1 day |
 | CFL coefficient | 0.5 |
 | MF-IMPES squared-residual tolerance | 1e-7 |
-| Jutul-FIM relative linear tolerance | 1e-7 |
+| Jutul-FIM linear tolerance | 1e-7 |
 | Transport block size | 8 × 8 × 8 |
 | Kimberlina | 0.5–8 million cells; 500,000 t/year; 10 years injection + 10 years shut-in |
 | SPE10 Model 2 | 60 × 220 × 85 cells; 439 t/year; 2 years injection + 2 years shut-in |
