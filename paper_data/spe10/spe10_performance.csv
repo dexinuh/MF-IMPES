@@ -1,0 +1,2 @@
+mf_time_s,mf_gpu_mib,mf_host_mib,mf_time_status,mf_memory_status,jutul_time_s,jutul_gpu_mib,jutul_host_mib,jutul_time_status,jutul_memory_status,mf_gpu_gib,mf_host_gib,jutul_gpu_gib,jutul_host_gib,speedup,gpu_reduction_pct,host_note,timing_note
+33.74653270840645,484.0,766.69140625,complete,complete,1849.124621482,3520.0,7580.671875,complete,complete,0.47265625,0.7487220764160156,3.4375,7.4029998779296875,54.794506963418286,86.25,Process high-water RSS: MF-IMPES after export; Jutul-FIM at simulation end.,MF-IMPES: solver_wall_s; Jutul-FIM: simulation_call_seconds.

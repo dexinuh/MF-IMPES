@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the accompanying manuscript and the geological data sources."
+title: "MF-IMPES: A matrix-free GPU-accelerated IMPES solver for large-scale geological CO2 storage simulation"
+type: software
+version: 1.0.0
+license: MIT
+authors:
+  - family-names: Wang
+    given-names: Dexin
+  - family-names: Chen
+    given-names: Jie
+  - family-names: Chen
+    given-names: Jiefu
+keywords:
+  - geological CO2 storage
+  - GPU computing
+  - IMPES
+  - matrix-free methods
+  - sparse transport storage

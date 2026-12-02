@@ -1,0 +1,7 @@
+[CUDA_Runtime_jll]
+local = false
+version = "12.4"
+
+[CUDA_Compiler_jll]
+local = false
+version = "12.4"
