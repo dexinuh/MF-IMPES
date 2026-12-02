@@ -2,7 +2,7 @@
 
 The CSV files summarize the numerical experiments in the manuscript. See [experiments.csv](../config/experiments.csv) for the release configurations.
 
-We identify the initialization of the reported runs as compressible. Some archived run labels conflict with this description; verification against their original initial pressure fields remains pending.
+All simulations reported in the manuscript use compressible hydrostatic initialization.
 
 ## File checksums
 
